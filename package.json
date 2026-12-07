@@ -1,0 +1,9 @@
+{
+  "name": "ai-innovation-club",
+  "private": true,
+  "description": "AI & Innovation Club website, hosted on Cloudflare Workers",
+  "scripts": {
+    "deploy": "npx wrangler@4 deploy",
+    "dev": "npx wrangler@4 dev"
+  }
+}
